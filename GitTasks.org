@@ -1,0 +1,33 @@
+** Description
+
+Git tasks container
+
+** Attributes
+
+| Name           | Description                                         | Required |
+|----------------+-----------------------------------------------------+----------|
+| verbose        | Unable/Disable Git commands verbosity               | false    |
+| settingsref    | Sets a settings reference ID to lookup git settings | true     |
+| localdirectory | Sets the Git local directory                        | true     |
+
+** Nested elements
+
+| Name         | Description                          |
+|--------------+--------------------------------------|
+| branchlist   | Creates a new nested branchlist task |
+| apply        | Creates a nested apply task.         |
+| add          | Creates a nested add task.           |
+| branch       | Creates a nested branch task.        |
+| branchdelete | Creates a nested branchdelete task.  |
+| checkout     | Creates a nested checkout task.      |
+| clean        | Creates a nested clean task.         |
+| clone        | Creates a nested clone task.         |
+| commit       | Creates a nested commit task         |
+| fetch        | Creates a nested fetch task          |
+| init         | Creates a nested init task           |
+| pull         | Creates a nested pull task.          |
+| push         | Creates a nested tag task.           |
+| uptodate     | Creates a nested tag task            |
+| tag          | Creates a nested tag task.           |
+| taglist      | Creates a nested taglist task        |
+| tagdelete    | Creats a nested tagdelete task.      |
