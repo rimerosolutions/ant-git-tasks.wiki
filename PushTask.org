@@ -1,0 +1,16 @@
+** Description
+
+Pushes a Git tag to a remote repository
+
+** Attributes
+
+| Name               | Description                                                     | Required |
+|--------------------+-----------------------------------------------------------------+----------|
+| includetags        | Whether or not to include all tags while pushing                | false    |
+| pushfailedproperty | Sets a boolean property if the git push fails                   | false    |
+| failonerror        | Whether or not an exception should be thrown if the task fails. | false    |
+| settingsref        | Sets a git settings reference                                   | false    |
+| unless             | Do not execute unless a given condition is met                  | false    |
+| if                 | Continue execution only if a condition is met                   | false    |
+| uri                | Sets the git repository uri                                     | false    |
+| directory          | Sets the Git repository directory                               | true     |
