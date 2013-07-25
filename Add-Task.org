@@ -19,3 +19,4 @@ Add files
 | Name    | Description                                                  |
 |---------+--------------------------------------------------------------|
 | fileset | Configure the fileset(s) of files to add to revision control |
+
