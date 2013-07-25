@@ -1,0 +1,17 @@
+** Description
+
+Git fetch Ant task
+
+** Attributes
+
+| Name              | Description                                                          | Required |
+|-------------------+----------------------------------------------------------------------+----------|
+| thinpack          | Sets the thin-pack preference for fetch operation.                   | true     |
+| removedeletedrefs | If set to true, refs are removed which no longer exist in the source | true     |
+| dryrun            | Sets whether the fetch operation should be a dry run                 | true     |
+| failonerror       | Whether or not an exception should be thrown if the task fails.      | false    |
+| settingsref       | Sets a git settings reference                                        | false    |
+| unless            | Do not execute unless a given condition is met                       | false    |
+| if                | Continue execution only if a condition is met                        | false    |
+| uri               | Sets the git repository uri                                          | false    |
+| directory         | Sets the Git repository directory                                    | true     |
