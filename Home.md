@@ -1,1 +1,0 @@
-Welcome to the ant-git-tasks wiki!

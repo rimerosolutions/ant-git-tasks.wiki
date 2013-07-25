@@ -1,0 +1,16 @@
+The *ant-git-tasks* custom tasks provide wrappers around the [[http://www.eclipse.org/jgit/documentation/][Eclipse JGit API]].
+
+Only a small subset of the Git commands are implemented.
+
+The expectation is that you use the git task container([[https://github.com/rimerosolutions/ant-git-tasks/wiki/GitTasks][GitTasks wiki page]]) and that you nest commands as needed.
+
+ : <git:settings refId="git.testing"
+ :               username="xxxtesting"
+ :               password="xxxtesting"
+ :               name="xxxtesting"
+ :               email="xxxtesting@gmail.com"/>
+ :
+ : <git:git localDirectory="gitRepoFolder" settingsRef="git.testing">
+ :   <git:init directory="gitRepoFolder" bare="false" />
+ :   <git:commit message="Initial commit" revCommitIdProperty="revcommit"/>
+ : </git:git>
