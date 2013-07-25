@@ -1,6 +1,6 @@
 ** Description
 
-Pushes a Git tag to a remote repository
+Perform a git push.
 
 ** Attributes
 
