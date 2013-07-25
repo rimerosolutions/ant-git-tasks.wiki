@@ -1,0 +1,13 @@
+** Description
+
+Sets reusable Git settings (credentials and identity)
+
+** Attributes
+
+| Name     | Description                           | Required |
+|----------+---------------------------------------+----------|
+| refid    | Sets a project reference id for reuse | true     |
+| name     | Sets the user's name                  | true     |
+| email    | Sets the user's email                 | true     |
+| username | Sets the user's name                  | true     |
+| password | Sets the user's password              | true     |
