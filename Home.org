@@ -14,3 +14,6 @@ The expectation is that you use the git task container([[https://github.com/rime
  :   <git:init/>
  :   <git:commit message="Initial commit" revCommitIdProperty="revcommit"/>
  : </git:git>
+
+Any attribute common to the git task container and its nested tasks is propagated to the children.
+For example, you can override the /directory/ or /git settings/ per task basis, by setting explicitly the /directory/ or /settingsRef/ attributes for example.
