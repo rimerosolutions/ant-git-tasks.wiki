@@ -1,6 +1,6 @@
 ** Description
 
-Git tasks container
+Git tasks container to nest git commands.
 
 ** Attributes
 
@@ -8,7 +8,7 @@ Git tasks container
 |----------------+-----------------------------------------------------+----------|
 | verbose        | Unable/Disable Git commands verbosity               | false    |
 | settingsref    | Sets a settings reference ID to lookup git settings | true     |
-| localdirectory | Sets the Git local directory                        | true     |
+| directory      | Sets the default git directory for nested tasks.    | true     |
 
 ** Nested elements
 
