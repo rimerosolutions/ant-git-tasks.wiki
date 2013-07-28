@@ -10,7 +10,7 @@ The expectation is that you use the git task container([[https://github.com/rime
  :               name="xxxtesting"
  :               email="xxxtesting@gmail.com"/>
  :
- : <git:git localDirectory="gitRepoFolder" settingsRef="git.testing">
- :   <git:init directory="gitRepoFolder" bare="false" />
+ : <git:git directory="gitRepoFolder" settingsRef="git.testing">
+ :   <git:init/>
  :   <git:commit message="Initial commit" revCommitIdProperty="revcommit"/>
  : </git:git>
