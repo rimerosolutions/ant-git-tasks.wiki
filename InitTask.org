@@ -6,9 +6,9 @@ Task to initialize a git repository
 
 | Name        | Description                                    | Required |
 |-------------+------------------------------------------------+----------|
-| bare        | Whether the repository is bare or not          | true     |
+| bare        | Whether the repository is bare or not          | false     |
 | settingsref | Sets a git settings reference                  | false    |
 | unless      | Do not execute unless a given condition is met | false    |
 | if          | Continue execution only if a condition is met  | false    |
 | uri         | Sets the git repository uri                    | false    |
-| directory   | Sets the Git repository directory              | true     |
+| directory   | Sets the Git repository directory, if not set in the parent task.              | true     |
