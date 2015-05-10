@@ -25,7 +25,7 @@ The build file contains few Ant tasks to appropriately set the library version a
 - =release-prepare-feature= if new features were added.
 - =release-prepare-major= for breaking changes, huge redesign, etc.
 
-You can see the above mentioned Ant targets by running =ant -p" at the root of the project folder.
+You can see the above mentioned Ant targets by running =ant -p= at the root of the project folder.
 
 ** Perform the release and set the snapshot property to false.
 Whether or not the build is a snapshot is controlled by the =snapshot= property in the =properties/release.properties= file. You need to set this flag to false to ensure the following:
@@ -33,9 +33,12 @@ Whether or not the build is a snapshot is controlled by the =snapshot= property 
 - Some git checks are run to ensure that the project tree is not dirty. When performing a release, the expectation is that ideally only the release properties file is updated prior creating an SCM tag, publishing, etc.
 - If the build is a snapshot, the artifacts get automatically pushed the the Sonatype snapshots repository, otherwise they are sent to the release staging repository.
 
+*Example for a release*
+The commands below will update the library version, compile the code, tag it in Git and push the build artifacts to the Sonatype Maven repository.
+: ant release-prepare-fix
+: ant -Dsnapshot=false clean maven-publish-remote
+
 ** Push to Maven central
 Login to [[oss.sonatype.org][oss.sonatype.org]] and perform a release accordingly to [[http://central.sonatype.org/pages/releasing-the-deployment.html][their instructions]], using the Nexus UI.
-
-
 
 
